@@ -1,0 +1,34 @@
+# SOE-DC01 Server Health Monitoring Report
+
+**Project:** Enterprise SOE & IT Technical Support Lab  
+**Module:** Server Monitoring  
+**Date:** 14 December 2026  
+**Server:** SOE-DC01
+
+## 1. CPU Monitoring
+- CPU utilisation: 8.62%
+
+## 2. Memory Monitoring
+- Committed memory usage: 42.96%
+
+## 3. Disk Monitoring
+- C: total capacity: 49.37 GB
+- C: free space: 36.23 GB
+- D: is a mounted Windows Server installation ISO, not a writable data disk.
+
+## 4. Critical Services
+
+| Service | Status |
+|---|---|
+| NTDS | Running |
+| DNS | Running |
+| Netlogon | Running |
+| DHCPServer | Running |
+| W32Time | Running |
+
+## 5. Conclusion
+Windows Server performance counters and PowerShell service checks were used to collect server health information.
+
+All five checked services were running during the assessment.
+
+**Limitation:** This is a manual monitoring snapshot. It is not a live Zabbix monitoring dashboard.
