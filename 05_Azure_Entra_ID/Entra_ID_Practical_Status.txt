@@ -1,0 +1,17 @@
+Project: SOE Technical Support Lab
+
+Module: Microsoft Azure / Entra ID
+
+Objective:
+Understand Microsoft Entra ID and its integration
+with on-premises Active Directory.
+
+Practical Status:
+Entra ID login and access were attempted.
+Access could not be completed due to account
+authentication/access limitations.
+
+Status: Pending Practical Completion
+
+Note:
+No successful Entra ID configuration is claimed.
