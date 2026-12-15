@@ -1,0 +1,13 @@
+DeviceProcessEvents
+| where FileName =~ "powershell.exe"
+    or FileName =~ "pwsh.exe"
+| project Timestamp, DeviceName, AccountName,
+          FileName, ProcessCommandLine
+| sort by Timestamp desc
+
+
+What does this query do?
+- DeviceProcessEvents — examines process execution events.
+- FileName — searches for PowerShell processes.
+- project — displays the device, account and command line.
+- sort — displays the newest events first.

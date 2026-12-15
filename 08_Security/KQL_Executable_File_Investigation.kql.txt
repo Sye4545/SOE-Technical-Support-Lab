@@ -1,0 +1,24 @@
+**DeviceFileEvents**
+
+**| where FileName endswith ".exe"**
+
+**| project Timestamp, DeviceName, InitiatingProcessAccountName,**
+
+&#x20;         **FileName, FolderPath, ActionType**
+
+**| sort by Timestamp desc**
+
+
+
+
+
+What does this query do?
+
+\- DeviceFileEvents — examines file activity.
+
+\- endswith ".exe" — filters executable files.
+
+\- project — displays file name, location, account and activity.
+
+\- sort — displays recent events first.
+

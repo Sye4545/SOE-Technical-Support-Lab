@@ -1,0 +1,31 @@
+# Security Event Investigation – Final Findings
+
+**Project:** Enterprise SOE & IT Technical Support Lab  
+**Module:** Security Operations and KQL Practice  
+**Date:** 14 December 2026
+
+## Dataset
+Seven simulated login events involving three accounts.
+
+## Investigation 1: Failed logins
+- Rahul / PC-01: 3 failed attempts.
+- Priya / PC-02: 1 failed attempt.
+
+## Investigation 2: Successful logins
+- Priya / PC-02: 1 successful login.
+- Amit / PC-03: 2 successful logins.
+- Rahul / PC-01: No successful login in the sample dataset.
+
+## Detection logic
+Accounts with three or more failed logins were identified for further investigation.
+
+## Analyst recommendations
+- Verify the user's activity.
+- Review authentication history.
+- Check device and source information.
+- Escalate confirmed suspicious activity.
+
+## Conclusion
+Practised filtering and analysing authentication events using Excel and translating the investigation logic into KQL.
+
+**Important:** All Excel records were simulated. KQL queries were prepared but not executed in a live Defender XDR tenant.

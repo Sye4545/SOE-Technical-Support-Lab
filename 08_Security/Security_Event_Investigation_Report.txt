@@ -1,0 +1,36 @@
+# Security Investigation Report
+
+**Project:** Enterprise SOE & IT Technical Support Lab  
+**Module:** Windows Security Event Investigation  
+**Device:** Windows 11 Host  
+**Date:** 14 December 2026
+
+## Objective
+Investigate Windows logon events using PowerShell and Windows Security logs.
+
+## Commands used
+- `Get-MpComputerStatus`
+- `Get-MpThreat`
+- `Get-MpThreatDetection`
+- `Get-WinEvent`
+
+## Events investigated
+
+| Event ID | Description | Finding |
+|---|---|---|
+| 4624 | Successful logon | Events found |
+| 4625 | Failed logon | No matching events found |
+
+## Logon analysis
+
+- Logon Type 2: Interactive logon.
+- Logon Type 5: Service logon.
+- Source IP 127.0.0.1: Local loopback address.
+- SYSTEM service logons were observed.
+
+## Conclusion
+Windows Security logs were successfully queried and analysed using PowerShell. Successful logon events were identified and their logon types were examined.
+
+No matching failed-logon events were returned during this investigation.
+
+**Limitation:** This investigation uses local Windows Security logs. It is not a live Microsoft Defender XDR Advanced Hunting investigation.

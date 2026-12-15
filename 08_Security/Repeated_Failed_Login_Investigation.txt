@@ -1,0 +1,29 @@
+# Repeated Failed Login Investigation
+
+**Project:** Enterprise SOE & IT Technical Support Lab
+
+**Environment:** Excel-based simulated security dataset
+
+## Objective
+Identify accounts with repeated failed login attempts.
+
+## Investigation results
+
+| Account | Device | Failed attempts |
+|---|---|---:|
+| Rahul | PC-01 | 3 |
+| Priya | PC-02 | 1 |
+
+## Finding
+Rahul recorded three failed login attempts from PC-01.
+
+## Recommended analyst actions
+1. Verify whether Rahul attempted these logins.
+2. Check for any successful login following the failures.
+3. Review additional authentication events.
+4. Escalate if suspicious activity is confirmed.
+
+## Conclusion
+Repeated failed login activity was identified using a sample security dataset. The investigation logic corresponds to a KQL detection query.
+
+**Note:** The dataset is simulated. No live Defender XDR investigation was performed.

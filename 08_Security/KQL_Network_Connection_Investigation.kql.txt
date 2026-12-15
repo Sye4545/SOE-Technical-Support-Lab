@@ -1,0 +1,13 @@
+DeviceNetworkEvents
+| where ActionType == "ConnectionSuccess"
+| project Timestamp, DeviceName, InitiatingProcessAccountName,
+          RemoteIP, RemotePort, RemoteUrl
+| sort by Timestamp desc
+
+
+What does this query do?
+- DeviceNetworkEvents — examines network connection events.
+- ConnectionSuccess — filters successful connections.
+- RemoteIP — shows the destination IP address.
+- RemotePort — shows the destination port.
+- RemoteUrl — shows the destination URL, when available.

@@ -1,0 +1,23 @@
+PROJECT: Enterprise SOE & IT Technical Support Lab
+MODULE: Microsoft Defender Antivirus
+
+Environment:
+Windows 11 Host
+
+Practical Checks:
+1. Defender service status: Enabled
+2. Antivirus enabled: True
+3. Real-time protection: True
+4. Threat records: None returned
+5. Threat detection history: None returned
+6. Behavior monitoring: Enabled
+7. IOAV protection: Enabled
+8. Script scanning: Enabled
+
+Result:
+Microsoft Defender Antivirus protection settings
+were verified successfully using PowerShell.
+
+Note:
+This practical uses local Microsoft Defender Antivirus.
+It does not represent a live Defender XDR investigation.

@@ -1,0 +1,22 @@
+**DeviceLogonEvents**
+
+**| where ActionType == "LogonFailed"**
+
+**| summarize FailedAttempts = count() by AccountName, DeviceName**
+
+**| where FailedAttempts >= 3**
+
+**| sort by FailedAttempts desc**
+
+
+
+Understand what happens:
+
+1\. Collects failed login events.
+
+2\. Counts failed attempts for each account and device.
+
+3\. Filters accounts with three or more failures.
+
+4\. Displays the highest number of failures first.
+

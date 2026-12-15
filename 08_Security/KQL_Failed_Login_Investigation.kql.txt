@@ -1,0 +1,11 @@
+DeviceLogonEvents
+| where ActionType == "LogonFailed"
+| project Timestamp, DeviceName, AccountName, ActionType
+| sort by Timestamp desc
+
+what does that query do?
+- DeviceLogonEvents — selects device login events.
+- where — filters the records.
+- LogonFailed — looks for failed login attempts.
+- project — displays selected columns.
+- sort — shows the newest events first.
