@@ -18,7 +18,7 @@ The lab was built using VMware Workstation Pro and Windows Server 2022 to practi
 
 ## Practical Areas Covered
 
-1. **Windows Server Administration** – Server installation, configuration, domain controller promotion, and service verification.
+1. **Windows Server Administration** – Installation, configuration, domain controller promotion, and service verification.
 2. **Active Directory** – OU structure, departmental OUs, and domain user management.
 3. **DNS and DHCP** – DNS configuration, DNS records, and DHCP scope configuration.
 4. **Group Policy** – GPO creation and desktop restriction policy practice.
@@ -50,4 +50,13 @@ This folder contains:
 ## Learning Outcomes
 
 - Windows Server and Active Directory administration.
-- DNS, DHCP, and Group Policy
+- DNS, DHCP, and Group Policy configuration.
+- PowerShell scripting and automation.
+- Windows troubleshooting and event analysis.
+- Server health monitoring.
+- Security fundamentals and KQL query writing.
+- IT incident management concepts.
+
+## Author
+
+SOE Technical Support Lab Project
