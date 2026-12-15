@@ -2,17 +2,19 @@
 
 ## Project Overview
 
-This project demonstrates a hands-on System and Operations Engineering (SOE) and Technical Support lab built using VMware Workstation Pro and Windows Server 2022.
+A hands-on System and Operations Engineering (SOE) and Technical Support lab built using VMware Workstation Pro and Windows Server 2022.
 
-The objective was to gain practical experience in Windows Server administration, Active Directory, DNS, DHCP, Group Policy, PowerShell automation, troubleshooting, security and server monitoring.
+The project demonstrates practical skills in Windows Server administration, Active Directory, DNS, DHCP, Group Policy, PowerShell automation, troubleshooting, security fundamentals, and server health monitoring.
 
 ## Lab Environment
 
-- Host OS: Windows 11
-- Virtualization: VMware Workstation Pro
-- Server OS: Windows Server 2022
-- Domain Name: soe.local
-- Domain Controller: SOE-DC01
+| Component | Configuration |
+|---|---|
+| Host Operating System | Windows 11 Home |
+| Virtualization Platform | VMware Workstation Pro |
+| Server Operating System | Windows Server 2022 |
+| Domain Name | `soe.local` |
+| Domain Controller | `SOE-DC01` |
 
 ## Technologies and Skills
 
@@ -26,18 +28,19 @@ The objective was to gain practical experience in Windows Server administration,
 - Windows Event Viewer
 - Windows Defender Antivirus
 - Server Health Monitoring
-- Incident Management Concepts
+- KQL Query Practice
+- IT Incident Management Concepts
 
 ## Practical Implementations
 
 ### 1. Windows Server Administration
-- Installed Windows Server 2022.
-- Configured and renamed the server.
+- Installed and configured Windows Server 2022.
+- Renamed and configured the server.
 - Promoted the server to a Domain Controller.
 - Verified domain services and SYSVOL/NETLOGON shares.
 
 ### 2. Active Directory
-- Created the SOE_Company OU structure.
+- Created the `SOE_Company` OU structure.
 - Created departmental OUs.
 - Created and managed domain user accounts.
 - Practised Active Directory administration.
@@ -53,23 +56,25 @@ The objective was to gain practical experience in Windows Server administration,
 
 ### 5. PowerShell
 - Used PowerShell for Active Directory user administration.
-- Executed commands to retrieve domain user information.
+- Retrieved domain user information.
 - Developed a server health monitoring script.
 
 ### 6. Troubleshooting
-- Investigated DNS Client Events.
+- Investigated DNS Client events.
 - Analysed Windows Event ID 1014.
 - Practised DNS and network troubleshooting.
 
 ### 7. Monitoring
-- Developed a PowerShell server health monitoring script.
-- Collected CPU, memory and disk information.
+- Developed a PowerShell-based server health monitoring script.
+- Collected CPU, memory, and disk information.
 - Checked critical Windows services.
 - Generated CSV and text reports.
 
-### 8. Security
-- Checked Windows Defender Antivirus status.
+### 8. Security and KQL Practice
+- Checked Windows Defender Antivirus status on the Windows 11 host.
 - Examined antivirus and real-time protection status.
+- Prepared KQL queries for login, process, executable file, and network activity investigation.
+- Analysed simulated login-event data.
 
 ### 9. Incident Management
 - Created simulated incident records.
@@ -78,33 +83,33 @@ The objective was to gain practical experience in Windows Server administration,
 
 ## Project Documentation
 
-The documentation folder includes:
+See [`10_Project_Documentation`](10_Project_Documentation/) for:
 
-- Project architecture diagram
-- Project report PDF
-- PowerPoint presentation
-- Practical demonstration guide
-- Screenshots of lab implementations
+- Lab architecture diagram
+- Project report (PDF)
+- Project presentation (PPTX)
+- Practical demonstration guide (PDF)
+- Screenshots of practical implementations
 
 ## Learning Outcomes
 
-- Practical Windows Server administration.
-- Active Directory domain management.
-- DNS and DHCP administration.
-- Group Policy configuration.
+- Windows Server and Active Directory administration.
+- DNS and DHCP configuration.
+- Group Policy management.
 - PowerShell scripting and automation.
-- Windows troubleshooting and monitoring.
+- Windows troubleshooting and event analysis.
+- Server health monitoring.
+- Security fundamentals and KQL query writing.
 - IT incident management workflows.
 
-## Important Project Notes
+## Project Limitations and Notes
 
-This is a local virtual lab created for learning and practical demonstration.
-
-ServiceNow activities are simulated exercises, not live ServiceNow tickets.
-
-Microsoft Entra ID access was attempted but could not be completed due to account access limitations.
-
-A live Zabbix deployment and Defender XDR/KQL practical implementation are not included in the completed lab.
+- This is a local virtual lab created for learning and practical demonstration.
+- ServiceNow activities are simulated exercises; no live ServiceNow instance was used.
+- Microsoft Entra ID access was attempted but could not be completed due to account access limitations.
+- Monitoring was implemented using PowerShell; no live Zabbix deployment was performed.
+- Defender Antivirus was checked locally on the Windows 11 host; no Defender XDR deployment was completed.
+- KQL queries were prepared for practice and were not executed in a live Defender XDR environment.
 
 ## Author
 
