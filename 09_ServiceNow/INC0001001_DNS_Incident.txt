@@ -1,0 +1,43 @@
+# ServiceNow Incident Management Practical
+
+## Incident Record
+
+**Incident ID:** INC0001001
+
+**Category:** Software
+
+**Subcategory:** DNS
+
+**Short Description:** DNS name resolution failure on SOE-DC01
+
+**Caller:** Rahul Sharma
+
+**Configuration Item:** SOE-DC01
+
+**Priority:** P2 – High
+
+**Assignment Group:** Infrastructure Support
+
+**State:** In Progress
+
+### Description
+User reported DNS name resolution issues. Windows Event Viewer displayed DNS Client Events, Event ID 1014, indicating that the WPAD hostname could not be resolved because configured DNS servers did not respond.
+
+### Initial Investigation
+- Checked DNS Server service status.
+- Verified internal domain DNS resolution.
+- Checked DNS forwarder configuration.
+- Identified that external DNS forwarding was timing out.
+
+### Troubleshooting
+- Confirmed DNS service was running.
+- Verified internal domain records were resolving.
+- Identified an external DNS forwarding connectivity issue.
+- Avoided making unnecessary changes to the working internal AD DNS configuration.
+
+### Resolution
+Internal Active Directory DNS functionality remained operational. External DNS forwarding connectivity remained pending further investigation.
+
+**Resolution Code:** Workaround / Pending Investigation
+
+**Practical Type:** Simulated ServiceNow incident exercise – not created in a live ServiceNow instance.

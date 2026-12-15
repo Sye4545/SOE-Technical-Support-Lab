@@ -1,0 +1,21 @@
+# Incident Closure Record
+
+**Incident ID:** INC0001001
+
+**Resolution Status:** Resolved (Simulated Closure)
+
+**Root Cause:** External DNS forwarding connectivity issue. Internal AD DNS was functioning correctly.
+
+**Troubleshooting Performed:**
+1. Checked DNS Server service status.
+2. Verified internal domain name resolution.
+3. Reviewed DNS forwarder configuration.
+4. Identified external DNS forwarding timeout.
+
+**Resolution:** Internal DNS services remained operational. External forwarding issue was documented for further investigation.
+
+**User Confirmation:** Assumed for this simulated exercise.
+
+**Closure Notes:** Incident workflow and documentation completed as a training exercise. External connectivity was not verified as restored.
+
+**Practical Type:** Simulated ServiceNow incident closure.

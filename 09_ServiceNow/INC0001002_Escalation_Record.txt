@@ -1,0 +1,11 @@
+Incident ID: INC0001002
+Related Incident: INC0001001
+Escalation Level: L1 to L2
+Assignment Group: Infrastructure Support
+Reason for Escalation: DNS forwarding issue requires infrastructure investigation.
+Impact: Multiple departments (simulated)
+Urgency: High (simulated)
+Priority: P2 - High
+Status: Escalated
+L1 Actions: Checked DNS service and internal name resolution.
+L2 Actions Required: Investigate external DNS forwarding and network connectivity.
